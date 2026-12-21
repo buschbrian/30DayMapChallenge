@@ -56,12 +56,12 @@ The **Map collections** page (`docs/galleries/index.md`, still served at the
 ## Theme tables
 
 Each archived year has its theme table in `includes/themes-<year>.md`
-(`themes-2019.md` … `themes-2025.md`), pulled into the matching
+(`themes-2019.md` … `themes-2026.md`), pulled into the matching
 `docs/<year>/index.md` via the snippet directive `--8<-- "includes/themes-<year>.md"`.
-There is currently **no live theme table** for an upcoming year.
+The 2026 table is the latest; there is no table for 2027 yet.
 
-When the 2026 themes are announced: add `includes/themes-2026.md`, include it
-where needed, and add a literal copy to `README.md` between
+When the 2027 themes are announced: add `includes/themes-2027.md`, include it
+where needed, and replace the literal copy in `README.md` between
 `<!-- TABLE START -->` / `<!-- TABLE END -->` markers (GitHub does not process
 snippets). `scripts/ical.py` regenerates `themes.ical` by parsing those README
 markers (it expects exactly 30 rows); run it with `python scripts/ical.py`
